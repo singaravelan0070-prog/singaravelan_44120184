@@ -1,0 +1,41 @@
+﻿review_id,review_date,app_version,device,stars,review_text
+REV-0001,2026-11-01,3.4.1,Android,5,The new dashboard loads quickly and the layout is much easier to use.
+REV-0002,2026-11-02,3.4.1,iOS,1,The app crashes every time I try to open my account page.
+REV-0003,2026-11-03,3.4.1,Android,2,Search results take too long to appear after the latest update.
+REV-0004,2026-11-04,3.4.1,iOS,4,"I like the cleaner design, but please add a dark mode."
+REV-0005,2026-11-05,3.4.0,Android,3,The app works fine. Notifications arrive sometimes late.
+REV-0006,2026-11-06,3.4.0,iOS,1,I cannot reset my password because the verification code never arrives.
+REV-0007,2026-11-07,3.4.0,Android,5,Payment completed instantly and the confirmation was clear.
+REV-0008,2026-11-08,3.4.0,Web,2,The filter option disappears when I return from a product page.
+REV-0009,2026-11-09,3.4.0,Android,4,"Customer support solved my issue, but response time could be faster."
+REV-0010,2026-11-10,3.3.0,iOS,1,The latest version drains my battery even when I am not using the app.
+REV-0011,2026-11-11,3.3.0,Android,5,Everything is simple and easy to understand. Great experience.
+REV-0012,2026-11-12,3.3.0,Android,3,Please explain the new settings. I am not sure what the options do.
+REV-0013,2026-11-13,3.3.0,Web,2,Exporting my report fails with an error message.
+REV-0014,2026-11-14,3.3.0,iOS,4,The app is useful and stable. It would be better with more languages.
+REV-0015,2026-11-15,3.3.0,Android,1,I was charged twice for one order and have not received a refund.
+REV-0016,2026-11-16,3.2.0,Android,5,Login with fingerprint is fast and works perfectly.
+REV-0017,2026-11-17,3.2.0,iOS,2,The app logs me out several times during the day.
+REV-0018,2026-11-18,3.2.0,Android,3,The update installed successfully. I have not noticed any major changes.
+REV-0019,2026-11-19,3.2.0,Web,1,Images do not load on the product details screen.
+REV-0020,2026-11-20,3.2.0,iOS,5,Helpful features and a smooth checkout process. Thank you.
+REV-0021,2026-11-21,3.4.1,Android,2,The font is too small on my phone and there is no text-size setting.
+REV-0022,2026-11-22,3.4.1,iOS,4,"Dark mode would be great, but the current interface looks good."
+REV-0023,2026-11-23,3.4.0,Android,1,I get a network error even when other apps are working.
+REV-0024,2026-11-24,3.4.0,Web,5,The new CSV download works perfectly and saves me a lot of time.
+REV-0025,2026-11-25,3.3.0,iOS,3,"The app is okay overall, but the onboarding instructions are confusing."
+REV-0026,2026-11-26,3.3.0,Android,2,The cart becomes empty when I close and reopen the application.
+REV-0027,2026-11-27,3.2.0,iOS,4,Notifications are useful and the app feels more responsive now.
+REV-0028,2026-11-28,3.2.0,Android,1,I cannot upload a profile picture. The upload stays stuck at zero percent.
+REV-0029,2026-11-29,3.4.1,Web,3,Please add an option to sort the review list by date.
+REV-0030,2026-11-30,3.4.1,Android,5,Excellent update. The dashboard and search are both much faster.
+REV-0031,2026-12-01,3.4.0,iOS,2,The app freezes when I tap the notification settings.
+REV-0032,2026-12-02,3.3.0,Android,4,"The new menu is easier to navigate, although some labels are unclear."
+REV-0033,2026-12-03,3.2.0,Web,3,"I can access my account, but the page design looks outdated."
+REV-0034,2026-12-04,3.4.1,iOS,1,The verification code arrives after it has already expired.
+REV-0035,2026-12-05,3.4.0,Android,5,Quick support and a successful refund. Very satisfied.
+REV-0036,2026-12-06,3.3.0,Web,2,The app does not remember my selected language after signing in.
+REV-0037,2026-12-07,3.2.0,Android,4,Good performance. Please add biometric login for more devices.
+REV-0038,2026-12-08,3.4.1,iOS,3,No major problems so far. I would like to see more customization.
+REV-0039,2026-12-09,3.4.0,Android,1,Checkout fails whenever I apply a discount coupon.
+REV-0040,2026-12-10,3.3.0,iOS,5,Reliable and convenient. I use it every day without problems.
