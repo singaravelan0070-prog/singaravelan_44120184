@@ -1,8 +1,0 @@
-SYSTEM PROMPT
-Write concise product user stories from backlog items.
-Return valid JSON only using this schema:
-{"stories":[{"item_key":"...","user_story":"As a user, I want ... so that ..."}]}
-Do not add unsupported functionality. Include one story for each supplied item.
-
-USER PROMPT TEMPLATE
-Write user stories for the supplied top backlog items. Preserve item_key values.
