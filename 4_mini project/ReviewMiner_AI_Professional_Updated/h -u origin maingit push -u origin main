@@ -1,0 +1,14 @@
+.gitattributes
+.gitignore
+Screen Recording 2026-12-07 125444.mp4
+ai55_app_review_feature_request_miner/.env.example
+ai55_app_review_feature_request_miner/.gitignore
+ai55_app_review_feature_request_miner/.streamlit/config.toml
+ai55_app_review_feature_request_miner/README.md
+ai55_app_review_feature_request_miner/app.py
+ai55_app_review_feature_request_miner/data/app_reviews.csv
+ai55_app_review_feature_request_miner/data/reviewminer_sample_40.csv
+ai55_app_review_feature_request_miner/prompts/classification_and_clustering.txt
+ai55_app_review_feature_request_miner/prompts/user_stories.txt
+ai55_app_review_feature_request_miner/requirements.txt
+ai55_app_review_feature_request_miner/test-log.md

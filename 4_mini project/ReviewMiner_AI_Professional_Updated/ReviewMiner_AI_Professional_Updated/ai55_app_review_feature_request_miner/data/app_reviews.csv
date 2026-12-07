@@ -1,0 +1,181 @@
+review_id,app_version,stars,review_date,review_text,device
+REV-0001,3.2.0,4,2026-01-01,Please add a dark mode option. The bright screen is hard to use at night. Please consider this in the next release.,Android
+REV-0002,3.2.0,1,2026-02-02,The app crashes whenever I open the payment page.,Android
+REV-0003,3.2.0,4,2026-03-03,I want fingerprint login so I do not need to type my password every time.,Android
+REV-0004,3.2.0,2,2026-04-04,Search results take too long to load and sometimes freeze.,iOS
+REV-0005,3.2.0,3,2026-05-05,Please allow users to download invoices as PDF.,iOS
+REV-0006,3.2.0,5,2026-06-06,The latest update fixed the login issue. Great work!,iOS
+REV-0007,3.2.0,5,2026-07-07,The app is simple and the design looks clean.,Android
+REV-0008,3.2.0,2,2026-08-08,Notifications arrive several hours late. Please consider this in the next release.,Android
+REV-0009,3.2.0,4,2026-09-09,Please add Tamil language support.,Android
+REV-0010,3.2.0,1,2026-10-10,I cannot reset my password; the reset link shows an error.,iOS
+REV-0011,3.2.0,4,2026-11-11,It would be useful to compare prices before checkout.,iOS
+REV-0012,3.2.0,5,2026-12-12,Customer support answered quickly. Thank you.,iOS
+REV-0013,3.2.0,2,2026-01-13,The app logs me out randomly while I am using it.,Android
+REV-0014,3.2.0,4,2026-02-14,Add an option to export my activity history to Excel.,Android
+REV-0015,3.2.0,5,2026-03-15,"Good application, works smoothly on my phone. Please consider this in the next release.",Android
+REV-0016,3.2.0,1,2026-04-16,The checkout button does nothing after I select a delivery address.,iOS
+REV-0017,3.2.0,4,2026-05-17,Please support UPI autopay for recurring payments.,iOS
+REV-0018,3.2.0,3,2026-06-18,I am not sure how to use this app.,iOS
+REV-0019,3.3.0,4,2026-07-19,பயன்பாட்டில் தமிழ் மொழி வசதி சேர்க்கவும்.,Android
+REV-0020,3.3.0,1,2026-08-20,La aplicación se cierra cuando intento pagar.,Android
+REV-0021,3.3.0,3,2026-09-21,Please add a dark mode option. The bright screen is hard to use at night.,Android
+REV-0022,3.3.0,1,2026-10-22,The app crashes whenever I open the payment page. Please consider this in the next release.,iOS
+REV-0023,3.3.0,4,2026-11-23,I want fingerprint login so I do not need to type my password every time.,iOS
+REV-0024,3.3.0,2,2026-12-24,Search results take too long to load and sometimes freeze.,iOS
+REV-0025,3.3.0,3,2026-01-25,Please allow users to download invoices as PDF.,Android
+REV-0026,3.3.0,5,2026-02-26,The latest update fixed the login issue. Great work!,Android
+REV-0027,3.3.0,5,2026-03-27,The app is simple and the design looks clean.,Android
+REV-0028,3.3.0,2,2026-04-01,Notifications arrive several hours late.,iOS
+REV-0029,3.3.0,4,2026-05-02,Please add Tamil language support. Please consider this in the next release.,iOS
+REV-0030,3.3.0,1,2026-06-03,I cannot reset my password; the reset link shows an error.,iOS
+REV-0031,3.3.0,4,2026-07-04,It would be useful to compare prices before checkout.,Android
+REV-0032,3.3.0,5,2026-08-05,Customer support answered quickly. Thank you.,Android
+REV-0033,3.3.0,2,2026-09-06,The app logs me out randomly while I am using it.,Android
+REV-0034,3.3.0,3,2026-10-07,Add an option to export my activity history to Excel.,iOS
+REV-0035,3.3.0,5,2026-11-08,"Good application, works smoothly on my phone.",iOS
+REV-0036,3.3.0,1,2026-12-09,The checkout button does nothing after I select a delivery address. Please consider this in the next release.,iOS
+REV-0037,3.4.0,4,2026-01-10,Please support UPI autopay for recurring payments.,Android
+REV-0038,3.4.0,3,2026-02-11,I am not sure how to use this app.,Android
+REV-0039,3.4.0,4,2026-03-12,பயன்பாட்டில் தமிழ் மொழி வசதி சேர்க்கவும்.,Android
+REV-0040,3.4.0,2,2026-04-13,La aplicación se cierra cuando intento pagar.,iOS
+REV-0041,3.4.0,3,2026-05-14,Please add a dark mode option. The bright screen is hard to use at night.,iOS
+REV-0042,3.4.0,1,2026-06-15,The app crashes whenever I open the payment page.,iOS
+REV-0043,3.4.0,4,2026-07-16,I want fingerprint login so I do not need to type my password every time. Please consider this in the next release.,Android
+REV-0044,3.4.0,2,2026-08-17,Search results take too long to load and sometimes freeze.,Android
+REV-0045,3.4.0,3,2026-09-18,Please allow users to download invoices as PDF.,Android
+REV-0046,3.4.0,5,2026-10-19,The latest update fixed the login issue. Great work!,iOS
+REV-0047,3.4.0,5,2026-11-20,The app is simple and the design looks clean.,iOS
+REV-0048,3.4.0,2,2026-12-21,Notifications arrive several hours late.,iOS
+REV-0049,3.4.0,4,2026-01-22,Please add Tamil language support.,Android
+REV-0050,3.4.0,1,2026-02-23,I cannot reset my password; the reset link shows an error. Please consider this in the next release.,Android
+REV-0051,3.4.0,4,2026-03-24,It would be useful to compare prices before checkout.,Android
+REV-0052,3.4.0,5,2026-04-25,Customer support answered quickly. Thank you.,iOS
+REV-0053,3.4.0,3,2026-05-26,The app logs me out randomly while I am using it.,iOS
+REV-0054,3.4.0,3,2026-06-27,Add an option to export my activity history to Excel.,iOS
+REV-0055,3.4.1,5,2026-07-01,"Good application, works smoothly on my phone.",Android
+REV-0056,3.4.1,1,2026-08-02,The checkout button does nothing after I select a delivery address.,Android
+REV-0057,3.4.1,4,2026-09-03,Please support UPI autopay for recurring payments. Please consider this in the next release.,Android
+REV-0058,3.4.1,3,2026-10-04,I am not sure how to use this app.,iOS
+REV-0059,3.4.1,4,2026-11-05,பயன்பாட்டில் தமிழ் மொழி வசதி சேர்க்கவும்.,iOS
+REV-0060,3.4.1,1,2026-12-06,La aplicación se cierra cuando intento pagar.,iOS
+REV-0061,3.4.1,3,2026-01-07,Please add a dark mode option. The bright screen is hard to use at night.,Android
+REV-0062,3.4.1,1,2026-02-08,The app crashes whenever I open the payment page.,Android
+REV-0063,3.4.1,4,2026-03-09,I want fingerprint login so I do not need to type my password every time.,Android
+REV-0064,3.4.1,2,2026-04-10,Search results take too long to load and sometimes freeze. Please consider this in the next release.,iOS
+REV-0065,3.4.1,3,2026-05-11,Please allow users to download invoices as PDF.,iOS
+REV-0066,3.4.1,5,2026-06-12,The latest update fixed the login issue. Great work!,iOS
+REV-0067,3.4.1,5,2026-07-13,The app is simple and the design looks clean.,Android
+REV-0068,3.4.1,2,2026-08-14,Notifications arrive several hours late.,Android
+REV-0069,3.4.1,4,2026-09-15,Please add Tamil language support.,Android
+REV-0070,3.4.1,1,2026-10-16,I cannot reset my password; the reset link shows an error.,iOS
+REV-0071,3.4.1,4,2026-11-17,It would be useful to compare prices before checkout. Please consider this in the next release.,iOS
+REV-0072,3.4.1,5,2026-12-18,Customer support answered quickly. Thank you.,iOS
+REV-0073,3.2.0,2,2026-01-19,The app logs me out randomly while I am using it.,Android
+REV-0074,3.2.0,3,2026-02-20,Add an option to export my activity history to Excel.,Android
+REV-0075,3.2.0,5,2026-03-21,"Good application, works smoothly on my phone.",Android
+REV-0076,3.2.0,1,2026-04-22,The checkout button does nothing after I select a delivery address.,iOS
+REV-0077,3.2.0,4,2026-05-23,Please support UPI autopay for recurring payments.,iOS
+REV-0078,3.2.0,3,2026-06-24,I am not sure how to use this app. Please consider this in the next release.,iOS
+REV-0079,3.2.0,5,2026-07-25,பயன்பாட்டில் தமிழ் மொழி வசதி சேர்க்கவும்.,Android
+REV-0080,3.2.0,1,2026-08-26,La aplicación se cierra cuando intento pagar.,Android
+REV-0081,3.2.0,3,2026-09-27,Please add a dark mode option. The bright screen is hard to use at night.,Android
+REV-0082,3.2.0,1,2026-10-01,The app crashes whenever I open the payment page.,iOS
+REV-0083,3.2.0,4,2026-11-02,I want fingerprint login so I do not need to type my password every time.,iOS
+REV-0084,3.2.0,2,2026-12-03,Search results take too long to load and sometimes freeze.,iOS
+REV-0085,3.2.0,3,2026-01-04,Please allow users to download invoices as PDF. Please consider this in the next release.,Android
+REV-0086,3.2.0,5,2026-02-05,The latest update fixed the login issue. Great work!,Android
+REV-0087,3.2.0,5,2026-03-06,The app is simple and the design looks clean.,Android
+REV-0088,3.2.0,2,2026-04-07,Notifications arrive several hours late.,iOS
+REV-0089,3.2.0,4,2026-05-08,Please add Tamil language support.,iOS
+REV-0090,3.2.0,1,2026-06-09,I cannot reset my password; the reset link shows an error.,iOS
+REV-0091,3.3.0,4,2026-07-10,It would be useful to compare prices before checkout.,Android
+REV-0092,3.3.0,5,2026-08-11,Customer support answered quickly. Thank you. Please consider this in the next release.,Android
+REV-0093,3.3.0,2,2026-09-12,The app logs me out randomly while I am using it.,Android
+REV-0094,3.3.0,3,2026-10-13,Add an option to export my activity history to Excel.,iOS
+REV-0095,3.3.0,5,2026-11-14,"Good application, works smoothly on my phone.",iOS
+REV-0096,3.3.0,1,2026-12-15,The checkout button does nothing after I select a delivery address.,iOS
+REV-0097,3.3.0,4,2026-01-16,Please support UPI autopay for recurring payments.,Android
+REV-0098,3.3.0,3,2026-02-17,I am not sure how to use this app.,Android
+REV-0099,3.3.0,4,2026-03-18,பயன்பாட்டில் தமிழ் மொழி வசதி சேர்க்கவும். Please consider this in the next release.,Android
+REV-0100,3.3.0,1,2026-04-19,La aplicación se cierra cuando intento pagar.,iOS
+REV-0101,3.3.0,3,2026-05-20,Please add a dark mode option. The bright screen is hard to use at night.,iOS
+REV-0102,3.3.0,1,2026-06-21,The app crashes whenever I open the payment page.,iOS
+REV-0103,3.3.0,4,2026-07-22,I want fingerprint login so I do not need to type my password every time.,Android
+REV-0104,3.3.0,2,2026-08-23,Search results take too long to load and sometimes freeze.,Android
+REV-0105,3.3.0,4,2026-09-24,Please allow users to download invoices as PDF.,Android
+REV-0106,3.3.0,5,2026-10-25,The latest update fixed the login issue. Great work! Please consider this in the next release.,iOS
+REV-0107,3.3.0,5,2026-11-26,The app is simple and the design looks clean.,iOS
+REV-0108,3.3.0,2,2026-12-27,Notifications arrive several hours late.,iOS
+REV-0109,3.4.0,4,2026-01-01,Please add Tamil language support.,Android
+REV-0110,3.4.0,1,2026-02-02,I cannot reset my password; the reset link shows an error.,Android
+REV-0111,3.4.0,4,2026-03-03,It would be useful to compare prices before checkout.,Android
+REV-0112,3.4.0,5,2026-04-04,Customer support answered quickly. Thank you.,iOS
+REV-0113,3.4.0,2,2026-05-05,The app logs me out randomly while I am using it. Please consider this in the next release.,iOS
+REV-0114,3.4.0,3,2026-06-06,Add an option to export my activity history to Excel.,iOS
+REV-0115,3.4.0,5,2026-07-07,"Good application, works smoothly on my phone.",Android
+REV-0116,3.4.0,1,2026-08-08,The checkout button does nothing after I select a delivery address.,Android
+REV-0117,3.4.0,4,2026-09-09,Please support UPI autopay for recurring payments.,Android
+REV-0118,3.4.0,4,2026-10-10,I am not sure how to use this app.,iOS
+REV-0119,3.4.0,4,2026-11-11,பயன்பாட்டில் தமிழ் மொழி வசதி சேர்க்கவும்.,iOS
+REV-0120,3.4.0,1,2026-12-12,La aplicación se cierra cuando intento pagar. Please consider this in the next release.,iOS
+REV-0121,3.4.0,3,2026-01-13,Please add a dark mode option. The bright screen is hard to use at night.,Android
+REV-0122,3.4.0,1,2026-02-14,The app crashes whenever I open the payment page.,Android
+REV-0123,3.4.0,4,2026-03-15,I want fingerprint login so I do not need to type my password every time.,Android
+REV-0124,3.4.0,2,2026-04-16,Search results take too long to load and sometimes freeze.,iOS
+REV-0125,3.4.0,3,2026-05-17,Please allow users to download invoices as PDF.,iOS
+REV-0126,3.4.0,5,2026-06-18,The latest update fixed the login issue. Great work!,iOS
+REV-0127,3.4.1,5,2026-07-19,The app is simple and the design looks clean. Please consider this in the next release.,Android
+REV-0128,3.4.1,2,2026-08-20,Notifications arrive several hours late.,Android
+REV-0129,3.4.1,4,2026-09-21,Please add Tamil language support.,Android
+REV-0130,3.4.1,1,2026-10-22,I cannot reset my password; the reset link shows an error.,iOS
+REV-0131,3.4.1,5,2026-11-23,It would be useful to compare prices before checkout.,iOS
+REV-0132,3.4.1,5,2026-12-24,Customer support answered quickly. Thank you.,iOS
+REV-0133,3.4.1,2,2026-01-25,The app logs me out randomly while I am using it.,Android
+REV-0134,3.4.1,3,2026-02-26,Add an option to export my activity history to Excel. Please consider this in the next release.,Android
+REV-0135,3.4.1,5,2026-03-27,"Good application, works smoothly on my phone.",Android
+REV-0136,3.4.1,1,2026-04-01,The checkout button does nothing after I select a delivery address.,iOS
+REV-0137,3.4.1,4,2026-05-02,Please support UPI autopay for recurring payments.,iOS
+REV-0138,3.4.1,3,2026-06-03,I am not sure how to use this app.,iOS
+REV-0139,3.4.1,4,2026-07-04,பயன்பாட்டில் தமிழ் மொழி வசதி சேர்க்கவும்.,Android
+REV-0140,3.4.1,1,2026-08-05,La aplicación se cierra cuando intento pagar.,Android
+REV-0141,3.4.1,3,2026-09-06,Please add a dark mode option. The bright screen is hard to use at night. Please consider this in the next release.,Android
+REV-0142,3.4.1,1,2026-10-07,The app crashes whenever I open the payment page.,iOS
+REV-0143,3.4.1,4,2026-11-08,I want fingerprint login so I do not need to type my password every time.,iOS
+REV-0144,3.4.1,3,2026-12-09,Search results take too long to load and sometimes freeze.,iOS
+REV-0145,3.2.0,3,2026-01-10,Please allow users to download invoices as PDF.,Android
+REV-0146,3.2.0,5,2026-02-11,The latest update fixed the login issue. Great work!,Android
+REV-0147,3.2.0,5,2026-03-12,The app is simple and the design looks clean.,Android
+REV-0148,3.2.0,2,2026-04-13,Notifications arrive several hours late. Please consider this in the next release.,iOS
+REV-0149,3.2.0,4,2026-05-14,Please add Tamil language support.,iOS
+REV-0150,3.2.0,1,2026-06-15,I cannot reset my password; the reset link shows an error.,iOS
+REV-0151,3.2.0,4,2026-07-16,It would be useful to compare prices before checkout.,Android
+REV-0152,3.2.0,5,2026-08-17,Customer support answered quickly. Thank you.,Android
+REV-0153,3.2.0,2,2026-09-18,The app logs me out randomly while I am using it.,Android
+REV-0154,3.2.0,3,2026-10-19,Add an option to export my activity history to Excel.,iOS
+REV-0155,3.2.0,5,2026-11-20,"Good application, works smoothly on my phone. Please consider this in the next release.",iOS
+REV-0156,3.2.0,1,2026-12-21,The checkout button does nothing after I select a delivery address.,iOS
+REV-0157,3.2.0,5,2026-01-22,Please support UPI autopay for recurring payments.,Android
+REV-0158,3.2.0,3,2026-02-23,I am not sure how to use this app.,Android
+REV-0159,3.2.0,4,2026-03-24,பயன்பாட்டில் தமிழ் மொழி வசதி சேர்க்கவும்.,Android
+REV-0160,3.2.0,1,2026-04-25,La aplicación se cierra cuando intento pagar.,iOS
+REV-0161,3.2.0,3,2026-05-26,Please add a dark mode option. The bright screen is hard to use at night.,iOS
+REV-0162,3.2.0,1,2026-06-27,The app crashes whenever I open the payment page. Please consider this in the next release.,iOS
+REV-0163,3.3.0,4,2026-07-01,I want fingerprint login so I do not need to type my password every time.,Android
+REV-0164,3.3.0,2,2026-08-02,Search results take too long to load and sometimes freeze.,Android
+REV-0165,3.3.0,3,2026-09-03,Please allow users to download invoices as PDF.,Android
+REV-0166,3.3.0,5,2026-10-04,The latest update fixed the login issue. Great work!,iOS
+REV-0167,3.3.0,5,2026-11-05,The app is simple and the design looks clean.,iOS
+REV-0168,3.3.0,2,2026-12-06,Notifications arrive several hours late.,iOS
+REV-0169,3.3.0,4,2026-01-07,Please add Tamil language support. Please consider this in the next release.,Android
+REV-0170,3.3.0,2,2026-02-08,I cannot reset my password; the reset link shows an error.,Android
+REV-0171,3.3.0,4,2026-03-09,It would be useful to compare prices before checkout.,Android
+REV-0172,3.3.0,5,2026-04-10,Customer support answered quickly. Thank you.,iOS
+REV-0173,3.3.0,2,2026-05-11,The app logs me out randomly while I am using it.,iOS
+REV-0174,3.3.0,3,2026-06-12,Add an option to export my activity history to Excel.,iOS
+REV-0175,3.3.0,5,2026-07-13,"Good application, works smoothly on my phone.",Android
+REV-0176,3.3.0,1,2026-08-14,The checkout button does nothing after I select a delivery address. Please consider this in the next release.,Android
+REV-0177,3.3.0,4,2026-09-15,Please support UPI autopay for recurring payments.,Android
+REV-0178,3.3.0,3,2026-10-16,I am not sure how to use this app.,iOS
+REV-0179,3.3.0,4,2026-11-17,பயன்பாட்டில் தமிழ் மொழி வசதி சேர்க்கவும்.,iOS
+REV-0180,3.3.0,1,2026-12-18,La aplicación se cierra cuando intento pagar.,iOS
